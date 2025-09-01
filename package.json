@@ -1,0 +1,23 @@
+{
+  "name": "new-folder",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server1.js & node server2.js & node server3.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "i": "^0.3.7",
+    "ioredis": "^5.4.1",
+    "npm": "^10.9.2",
+    "redis": "^4.7.0",
+    "socket.io": "^4.8.1",
+    "socket.io-emitter": "^3.2.0",
+    "socket.io-redis": "^6.1.1"
+  }
+}
